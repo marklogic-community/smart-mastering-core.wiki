@@ -25,6 +25,12 @@ The next step is to build a local version. From the project's root directory, ru
 
     gradle build
 
+#### Publish
+
+For your new version to be visible, it needs to be published. Maven allows you to publish locally, ie, to your own home directory. 
+
+    gradle publishToMavenLocal
+
 When this finishes, your local Maven repository should have a copy of Smart Mastering Core with the version number you specified in the previous step. Using PowerShell on Windows, I verify the build with this command:
 
     ls ~/.m2/repository/com/marklogic/community/smart-mastering-core
