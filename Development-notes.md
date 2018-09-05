@@ -13,7 +13,7 @@ The `examples/dhf-flow` example project shows how Smart Mastering works, pulling
 
 #### Set the Local Version
 
-The first step is to build a local copy of Smart Mastering. To do so, override the `version` property in your `gradle-local.properties` file (if you don't have one, create it in the root directory of the project). It will look like this:
+The first step is to build a local copy of Smart Mastering. To do so, override the `version` property in your `gradle.properties` file. (Make sure you don't commit this change.) It will look like this:
 
     version=1.0.0-DEV
 
@@ -39,7 +39,7 @@ That listing should include version 1.0.0-DEV (or whatever version you specified
 
 #### Update dhf-flow
 
-Now that you have a local version available, tell the example project to use it. In `examples/dhf-flow/`, create a `gradle-local.properties` file if you don't already have one, then add the following property:
+Now that you have a local version available, tell the example project to use it. In `examples/dhf-flow/`, update `gradle.properties` file with the following property value (make sure you don't commit this):
 
     smartMasteringVersion=1.0.0-DEV
 
